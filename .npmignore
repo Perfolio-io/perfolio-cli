@@ -1,0 +1,6 @@
+# Ship compiled runtime only — never test artifacts or sources.
+src
+tsconfig.json
+dist/**/*.test.js
+dist/**/*.test.d.ts
+dist/**/*.map

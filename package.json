@@ -1,0 +1,54 @@
+{
+  "name": "@perfolio.io/cli",
+  "version": "0.4.0",
+  "description": "Your coding agents draft your work record. Connect Claude Code, Cursor, Codex and more to Perfolio in one command.",
+  "keywords": [
+    "perfolio",
+    "cli",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "claude-code",
+    "cursor",
+    "codex",
+    "ai-agents",
+    "brag-document",
+    "performance-review",
+    "promotion",
+    "career",
+    "developer-tools"
+  ],
+  "homepage": "https://perfolio.io",
+  "license": "MIT",
+  "author": "Perfolio, Inc. <security@perfolio.io> (https://perfolio.io)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Perfolio-io/perfolio-cli.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Perfolio-io/perfolio-cli/issues",
+    "email": "security@perfolio.io"
+  },
+  "bin": {
+    "pfl": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "clean": "rm -rf dist",
+    "test": "npm run clean && tsc -p tsconfig.json && node scripts/run-tests.mjs && npm run clean && npm run build",
+    "prepublishOnly": "npm run clean && npm run build",
+    "typecheck": "tsc -p tsconfig.json --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "20.19.43",
+    "typescript": "5.9.3"
+  }
+}

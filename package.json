@@ -1,6 +1,6 @@
 {
   "name": "@perfolio.io/cli",
-  "version": "0.4.0",
+  "version": "0.4.1",
   "description": "Your coding agents draft your work record. Connect Claude Code, Cursor, Codex and more to Perfolio in one command.",
   "keywords": [
     "perfolio",
